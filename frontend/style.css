@@ -1,0 +1,95 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #de53d7;
+}
+
+h1 {
+  margin: 30px;
+}
+
+#imageContainer {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  width: 250px;
+  background: rgb(84, 206, 155);
+  padding: 15px;
+  border-radius: 20px;
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.card h2 {
+  font-size: 20px;
+}
+#imageForm {
+  width: 350px;
+  margin: 20px auto 40px;
+  padding: 20px;
+  background: rgb(111, 205, 150);
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+#imageForm input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  margin-bottom: 12px;
+  border: 2px solid #0d8229;
+  border-radius: 50px;
+  font-size: 15px;
+}
+
+#imageForm button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  background: #333;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#imageForm button:hover {
+  background: #555;
+}
+.card button {
+  padding: 8px 12px;
+  margin: 5px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.updateBtn {
+  background: #0d7be2;
+    border-radius: 50px;
+    border: 3px solid red;
+
+}
+.updateBtn:hover {
+  background: #999;
+  color: rgb(20, 61, 225);
+}
+
+.deleteBtn {
+  background: #333;
+  color: rgb(228, 232, 220);
+   border-radius: 50px;
+}
+.deleteBtn:hover {
+  background: #eb08bd;
+  color: #6a666a;
+}

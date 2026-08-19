@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Mountain",
+    "image": "https://images.unsplash.com/photo-1500534623283-312aade485b7"
+  },
+  {
+    "title": "Beach",
+    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e"
+  },
+  {
+    "title": "Forest",
+    "image": "https://images.unsplash.com/photo-1448375240586-882707db888b"
+  },
+  {
+    "title": "City",
+    "image": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df"
+  },
+  {
+    "title": "Desert",
+    "image": "https://images.unsplash.com/photo-1509316785289-025f5b846b35"
+  }
+]

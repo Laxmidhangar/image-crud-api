@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Image Gallery</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <h1>Image Gallery</h1>
+  <form id="imageForm">
+  <input
+    type="text"
+    id="title"
+    placeholder="Image title"
+    required
+  >
+
+  <input
+    type="text"
+    id="image"
+    placeholder="Image URL"
+    required
+  >
+
+  <button type="submit" id="submitBtn">Add Image</button>
+</form>
+
+  <div id="imageContainer"></div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
